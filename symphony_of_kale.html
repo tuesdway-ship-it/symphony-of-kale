@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Symphony of Kale</title>
+  <style>
+    body { background:#0f0f0f; color:#f0f0f0; font-family: Arial, ui-sans-serif, system-ui; margin:0; }
+    header {
+      padding: 4rem 2rem;
+      text-align: center;
+          background: linear-gradient(to bottom, rgba(0,0,0,.7), #0f0f0f),
+        url('crescendo.png')
+        center/cover no-repeat;
+    }
+    header h1 { font-size: 2.4rem; margin: .75rem 0; }
+    header p { color:#d7d7d7; max-width: 720px; margin: 0 auto; }
+    nav { display:flex; justify-content:center; gap:1.25rem; margin-top: 1.75rem; flex-wrap: wrap; }
+    nav a { color:#bdbdbd; text-decoration:none; font-size:.95rem; padding:.35rem .6rem; border-radius:8px; border:1px solid transparent }
+    nav a:hover { color:#fff; border-color:#2a2a2a; background:#1a1a1a; }
+    .sections { display:grid; gap:1.5rem; padding: 2.25rem 2rem 3rem; max-width: 1100px; margin: 0 auto; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+    .card { background:#151515; border:1px solid #2a2a2a; border-radius:14px; padding:1.25rem 1.25rem 1.5rem; transition:.25s background; }
+    .card:hover { background:#1b1b1b; }
+    .card img { width:100%; height:160px; object-fit:cover; border-radius:10px; margin-bottom: .9rem; background:#0d0d0d; border:1px solid #232323; }
+    .card h2 { margin:.25rem 0 .35rem; font-size:1.25rem; }
+    .card p { color:#c8c8c8; font-size:.95rem; line-height:1.65; margin:.35rem 0 0; }
+    .list { margin:.35rem 0 0; color:#cfcfcf; }
+    .list li { margin:.25rem 0; }
+    .badge { display:inline-block; padding:.2rem .55rem; border:1px solid #2a2a2a; border-radius:999px; font-size:.8rem; color:#d0d0d0; margin:.2rem .25rem .2rem 0; background:#121212; }
+    table { width:100%; border-collapse:collapse; margin-top:.5rem; }
+    th, td { border:1px solid #2a2a2a; padding:.55rem .6rem; font-size:.92rem; }
+    th { text-align:left; background:#191919; color:#e6e6e6; }
+    td { color:#cfcfcf; background:#141414; }
+    footer { padding: 2rem; text-align:center; border-top:1px solid #2a2a2a; color:#8b8b8b; font-size:.85rem; }
+    footer p { margin:.3rem 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <p style="letter-spacing:.22em; text-transform:uppercase; font-size:.8rem; color:#b0b0b0;">Welcome</p>
+    <h1>🎼 Symphony of Kale</h1>
+    <p>“Silence creates the space where music breathes.”<br/>
+       <b>Kale Yudhistara</b> — Producer • Composer • Sound Engineer</p>
+    <nav>
+      <a href="#profile">Profile</a>
+      <a href="#personality">Personality</a>
+      <a href="#education">Education</a>
+      <a href="#career">Career</a>
+      <a href="#family">Family</a>
+      <a href="#lifestyle">Lifestyle</a>
+    </nav>
+  </header>
+
+  <main class="sections">
+    <!-- PROFILE -->
+    <section id="profile" class="card">
+      <img src="timbre.jpg" alt="Kale Profile">
+      <h2>Profile (Timbre)</h2>
+      <p><b>Nama:</b> Kale Yudhistara<br>
+         <b>TTL:</b> Surabaya, 7 Agustus 1992<br>
+         <b>Pekerjaan:</b> Music Producer • Composer • Sound Engineer<br>
+         <b>Domisili:</b> Menteng, Jakarta<br>
+         <b>Darah:</b> Surabaya – Korea<br>
+         <b>Zodiak:</b> Leo · <b>MBTI:</b> INTJ · <b>Love Language:</b> Quality Time, Acts of Service</p>
+    </section>
+
+    <!-- PERSONALITY -->
+    <section id="personality" class="card">
+      <img src="sonata.png" alt="Kale Personality">
+      <h2>Personality (Sonata)</h2>
+      <p>INTJ — introvert, perfeksionis, observatif, hemat kata. Jarang bicara, lebih banyak mendengar; biarkan musik yang berbicara.</p>
+      <p><b>Motto:</b> “Silence creates the space where music breathes.”</p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="card">
+      <img src="etude.jpg" alt="Kale Education">
+      <h2>Education (Étude)</h2>
+      <p><b>SD:</b> Ciputra Surabaya · <b>SMP:</b> Ciputra Surabaya ·
+         <b>SMA:</b> Jakarta International School (JIS) ·
+         <b>S1:</b> Berklee College of Music, Boston (Music Production & Engineering)</p>
+    </section>
+
+    <!-- CAREER -->
+    <section id="career" class="card">
+      <img src="crescendo.png" alt="Kale Career">
+      <h2>Career Path (Crescendo)</h2>
+      <p><b>Assistant Sound Engineer — Boston</b>: mulai dari studio kecil.<br>
+         <b>Intern — Seoul</b>: exposure K-pop workflow.<br>
+         <b>Independent Producer — Jakarta</b>: produksi musik, scoring, mixing & mastering.</p>
+    </section>
+
+    <!-- FAMILY -->
+    <section id="family" class="card">
+      <img src="resonance.jpg" alt="Kale Family">
+      <h2>Family Resonance</h2>
+      <p><b>Ayah:</b> Dr. Adrian Prasetyo Sumitro — Dokter Ortopedi RSCM<br>
+         <b>Ibu:</b> Eugene Han Soejatmiko, M.Arch — Arsitek<br>
+         <b>Adik:</b> Christine Violetta — Dokter Anak RSCM</p>
+      <p>Dinamika keluarga: hubungan dengan ayah kaku, ibu penengah, adik dekat dengan Kale.</p>
+    </section>
+
+    <!-- LIFESTYLE -->
+    <section id="lifestyle" class="card">
+      <img src="interlude.jpg" alt="Lifestyle Image">
+      <h2>Lifestyle (Interlude)</h2>
+      <p>Domisili: Casa Harmonia Residence, Menteng, Jakarta. Studio musik pribadi dengan grand piano sebagai pusat aktivitas.</p>
+      <p>Kebiasaan: malam hari ditemani city lights Jakarta, musik jadi bahasa sehari-hari.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Timbre • Sonata • Étude • Crescendo • Resonance • Interlude</p>
+    <p>© Kale Yudhistara — “Let the music speak.”</p>
+  </footer>
+</body>
+</html>
